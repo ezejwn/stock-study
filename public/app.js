@@ -382,11 +382,18 @@ function catalystHtml(data, news = []) {
 }
 
 // 사업 아이템: 사업보고서 '사업의 내용' 요약 + 주요 제품 매출 비중
-async function loadBusiness(code) {
+async function loadBusiness(code, tries = 0) {
   const box = () => $("#gBiz");
   try {
-    const b = await api(`/api/business?code=${code}`);
+    const b = await api(`/api/business?code=${code}${tries ? `&t=${Date.now()}` : ""}`);
     if (currentCode !== code || !box()) return;
+    // 처음 보는 사업보고서는 서버가 뒤에서 읽는 중 → 화면은 그대로 쓰고 15초마다 다시 확인 (최대 약 15분)
+    if (b.pending) {
+      const sec = Math.round((Date.now() - (b.since || Date.now())) / 1000);
+      box().innerHTML = `<p class="d">사업보고서를 처음 읽는 중이에요 (DART가 느려서 1~5분 걸릴 수 있어요${sec > 20 ? ` · ${Math.floor(sec / 60)}분 ${sec % 60}초 지남` : ""}). 다른 내용은 먼저 보셔도 돼요.${b.report ? ` <a href="${esc(safeUrl(b.report.url))}" target="_blank" rel="noopener">원문 보기</a>` : ""}</p>`;
+      if (tries < 60) setTimeout(() => { if (currentCode === code) loadBusiness(code, tries + 1); }, 15000);
+      return;
+    }
     const one = b.overview[0] || (b.summary ? b.summary.split(/(?<=다\.)\s/)[0] : "");
     if (one && $("#oneLiner")) $("#oneLiner").textContent = one;
     if (!b.overview.length && !b.summary && !b.products.length && !b.productsText) {
