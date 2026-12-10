@@ -28,3 +28,15 @@ if (sent > zip.length * 0.5 || b.products.length !== 4) process.exit(1);
   console.log(`첨부가 앞에 있는 zip: 제품 ${b2.products.length}개`);
   if (b2.products.length !== 4) process.exit(1);
 }
+
+// 시간 안에 못 읽으면 받은 양·파일 이름이 담긴 오류
+{
+  const zip3 = zipSync({ "20260310000999_00760.xml": strToU8(Array.from({ length: 200000 }, () => Math.random().toString(36)).join("")) });
+  let s3 = 0;
+  globalThis.fetch = async (u, o) => new Response(new ReadableStream({
+    async pull(c) { if (o?.signal?.aborted) return c.error(Object.assign(new Error("a"), { name: "AbortError" })); await new Promise((r) => setTimeout(r, 50)); if (s3 >= zip3.length) return c.close(); c.enqueue(zip3.slice(s3, s3 += 8192)); },
+  }));
+  const msg = await streamBusinessXml("20260310000999", Date.now() + 1000).then(() => "성공?", (e) => e.message);
+  console.log("오류 메시지:", msg);
+  if (!/받은 양/.test(msg)) process.exit(1);
+}
