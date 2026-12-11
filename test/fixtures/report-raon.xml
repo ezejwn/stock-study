@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DOCUMENT><BODY>
+<SECTION-1><TITLE>II. 사업의 내용</TITLE>
+<P></P>
+<LIBRARY>
+<SECTION-2>
+<TITLE>1. 사업의 개요</TITLE>
+<P></P>
+<P>가. 회사의 개요 및 시장 환경</P>
+<P>  당사는 2012년 설립된 AI 보안·인증 플랫폼 기업으로, 생체인증 기반 다중인증(MFA), 통합 계정·권한 관리(IAM), 블록체인 기반 분산신원인증(DID), 보안 컨설팅 및 블라인드 모의해킹 서비스 등을 통해 개인·기업·국가의 디지털 자산과 신원을 보호하는 보안 및 인증 기술을 제공하고 있습니다. 당사는 디지털 인증(Authentication)과 접근 관리(Access Management) 역량을 바탕으로 신뢰 가능한 디지털 환경 구축에 기여하고 있습니다.</P>
+<P> </P>
+<P>최근 디지털 전환(Digital Transformation)의 가속화와 에이전틱 AI(Agentic AI) 기술 확산으로 기업과 공공기관의 정보 시스템이 빠르게 고도화되고 있습니다.</P>
+<P>나. 주요 사업 부문별 현황</P>
+<P>(1) 솔루션 사업부문</P>
+</SECTION-2>
+<SECTION-2>
+<TITLE ATOC="Y">2. 주요 제품 및 서비스</TITLE>
+<P></P>
+<P>가. 주요 제품 등의 현황</P>
+<TABLE BORDER="0"><TBODY><TR><TD></TD><TD>(단위 : 백만원, %)</TD></TR></TBODY></TABLE>
+<TABLE BORDER="1">
+<THEAD>
+<TR><TH ROWSPAN="2">사업부문</TH><TH ROWSPAN="2">매출유형</TH><TH ROWSPAN="2">품목</TH><TH ROWSPAN="2">구체적 용도</TH><TH ROWSPAN="2">주요상표 등</TH><TH>제28기(2025년말)</TH><TH>제27기(2024년말)</TH><TH>제26기(2023년말)</TH></TR>
+<TR><TH>매출액(비율)</TH><TH>매출액(비율)</TH><TH>매출액(비율)</TH></TR>
+</THEAD>
+<TBODY>
+<TR><TD ROWSPAN="5">솔루션사업　　　　</TD><TD ROWSPAN="5">솔루션</TD><TD>통합접근관리</TD><TD>로그인 또는 서비스 계정의 통합인증, 통합권한관리 기능 제공</TD><TD>TouchEn wiseaccess </TD><TD>6,532(10.3) </TD><TD> 5,197(8.3) </TD><TD> 5,760(12.1) </TD></TR>
+<TR><TD>PC보안</TD><TD>온라인 서비스 환경에서의 키보드보안, 웹보안, 백신, 방화벽</TD><TD>TouchEn key 등</TD><TD> 4,520(7.1) </TD><TD> 5,278(8.4) </TD><TD> 4,918(9.5) </TD></TR>
+<TR><TD>모바일 보안</TD><TD>- 모바일 환경에서 FIDO spec에 기반한 생체인증 기능을 제공- 모바일 환경에서의 키보드보안</TD><TD>TouchEn OnePass 등</TD><TD> 16,723(26.2) </TD><TD> 20,302(32.5) </TD><TD> 15,408(29.7) </TD></TR>
+<TR><TD>유비쿼터스PKI</TD><TD>온라인 서비스 환경에서 암호인증, 전자서명 기능을 제공</TD><TD>Key#biz 등</TD><TD>859(1.3) </TD><TD> 1,356(2.2) </TD><TD> 1,109(2.1) </TD></TR>
+<TR><TD>기타　　　</TD><TD>- 인증통합관리- 기타제품</TD><TD>OneAccess 등</TD><TD> 2,927(4.6) </TD><TD> 4,691(7.5) </TD><TD> 14,045(27.1) </TD></TR>
+<TR><TD COLSPAN="5">솔루션사업 계</TD><TD>31,561(49.5)</TD><TD>36,824(58.9)</TD><TD>41,240(79.6)</TD></TR>
+<TR><TD ROWSPAN="4">서비스사업　</TD><TD>화이트햇 컨설팅</TD><TD>취약점분석, 보안컨설팅</TD><TD>- 기업 맞춤형 프리미엄 모의 해킹 서비스</TD><TD>Raon CTF 등</TD><TD> 7,459(11.7) </TD><TD> 5,056(8.1) </TD><TD> 5,625(10.9) </TD></TR>
+<TR><TD>IDaaS 인증　　　</TD><TD>이통사/금융사 제휴</TD><TD>- 스마트폰 USIM에 공동인증서 발급ㆍ저장 서비스</TD><TD>USIM스마트인증 등</TD><TD> 8,562(13.4) </TD><TD> 6,424(10.3) </TD><TD> 6,960(13.4) </TD></TR>
+<TR><TD ROWSPAN="2">블록체인서비스(BaaS)　</TD><TD>디지털 인증　</TD><TD>- 모바일신분증, 디지털증명서 인증·검증</TD><TD>OmniOne CX 등</TD><TD>16,510(25.9) </TD><TD>13,634(21.8) </TD><TD> 3,279(6.3) </TD></TR>
+<TR><TD>NFT&amp;Digital Badge</TD><TD>- 유틸리티 NFT 거래소 운영</TD><TD>OmniOne NFT 등</TD><TD> 183(0.3) </TD><TD> 606(1.0) </TD><TD> 117(0.2) </TD></TR>
+<TR><TD COLSPAN="5">서비스사업 계</TD><TD>32,714(51.3) </TD><TD> 25,720(41.2) </TD><TD>15,981(30.8) </TD></TR>
+<TR><TD COLSPAN="5">기타(*)</TD><TD>(524)(-0.8) </TD><TD> (52)(-0.1) </TD><TD> (5,380)(-10.4) </TD></TR>
+<TR><TD COLSPAN="5">합계</TD><TD>63,751(100.0) </TD><TD>62,492(100.0) </TD><TD>51,841(100.0) </TD></TR>
+</TBODY>
+</TABLE>
+<P>(*) 기타의 매출액은 연결회사간 내부거래 상계액을 합산한 금액입니다.</P>
+</SECTION-2>
+<SECTION-2><TITLE>3. 원재료 및 생산설비</TITLE><P>해당사항 없음.</P></SECTION-2>
+</LIBRARY>
+</SECTION-1></BODY></DOCUMENT>

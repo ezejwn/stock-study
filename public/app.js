@@ -307,7 +307,7 @@ async function renderDetail(code, fresh = false) {
 let detailCtx = null;
 
 // ---------- 한눈에 보기 ----------
-const SEG_COLORS = ["#16325c", "#0f7b8a", "#d27a12", "#6b4fbb", "#3b8f4c", "#b3405a", "#8a8f98"];
+const SEG_COLORS = ["#16325c", "#0f7b8a", "#d27a12", "#6b4fbb", "#3b8f4c", "#b3405a", "#5b7fa6", "#8a8f98"];
 function won(n) {
   if (n == null || !Number.isFinite(n)) return "-";
   const eok = n / 1e8, a = Math.abs(eok), sign = eok < 0 ? "-" : "";
@@ -410,7 +410,8 @@ async function loadBusiness(code, tries = 0) {
       // "DX 부문 · TV, 모니터 …" → 사업: DX 부문 / 주요 제품: TV, 모니터 …
       const [head, ...tail] = p.name.split(" · ");
       const label = tail.length ? head : p.name;
-      const detail = [tail.join(" · "), p.use].filter(Boolean).join(" — ");
+      const body = [tail.join(" · "), p.use].filter(Boolean).join(" — ");
+      const detail = [p.group ? `[${p.group}]` : "", body].filter(Boolean).join(" ");
       return { ...p, label, detail, w: total > 100 ? (p.ratio / total) * 100 : p.ratio, c: SEG_COLORS[i % SEG_COLORS.length] };
     });
     const hasDetail = segs.some((p) => p.detail);
